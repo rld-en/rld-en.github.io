@@ -1,0 +1,1 @@
+(()=>{'use strict';const form=document.querySelector('.contact-form');if(!form)return;form.addEventListener('formdata',event=>{const selected=Array.from(form.querySelectorAll('[data-service-interest]:checked'),input=>input.value);if(selected.length)event.formData.set('message',selected.join(' / ')+'\n\n'+event.formData.get('message'));});})();

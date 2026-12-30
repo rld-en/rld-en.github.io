@@ -1,0 +1,524 @@
+/* SEO / GEO / Video pages: tighter above-the-fold pacing + new content blocks ⏎ Load after rld7-seo.css to override the compact-version rules and add new components. ⏎ Shared variables: --sx-* (sx = seo extended) */
+
+:root {
+  --sx-ink: #0d2440;
+  --sx-body: #5f7591;
+  --sx-blue: #0669f8;
+  --sx-blue-deep: #0b4fb8;
+  --sx-line: #dcebfa;
+  --sx-soft: #f4faff;
+  --sx-coral: #ff7a5c;
+}
+
+/* ---------- 1. Above the Fold: Tighten Vertical Spacing ---------- */
+.seo-hero {
+  padding: 12px 0 0;
+}
+
+.seo-hero .breadcrumb {
+  margin-bottom: 10px;
+}
+
+.seo-hero-layout {
+  min-height: 320px;
+  gap: 30px;
+}
+
+.seo-search-art {
+  height: 322px;
+  transform: scale(.88);
+  transform-origin: center center;
+}
+
+.seo-page h1 {
+  margin: 16px 0 18px;
+}
+
+.seo-problems {
+  padding: 20px 0 26px;
+}
+
+.seo-problems > div {
+  padding-right: 18px;
+}
+
+.seo-services {
+  padding-top: 50px;
+}
+
+.seo-services > h2 {
+  margin: 0 0 30px;
+}
+
+.seo-editorial {
+  min-height: 246px;
+  gap: 40px;
+}
+
+.seo-illustration {
+  height: 224px;
+}
+
+.seo-flow {
+  padding: 46px 0;
+  margin: 34px 0;
+}
+
+.seo-final {
+  padding: 48px 0 44px;
+}
+
+/* ---------- 2. Shared Section Header ---------- */
+.sx-sec {
+  padding: 14px 0 4px;
+}
+
+.sx-head {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.sx-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.4px;
+  color: #4d7ba8;
+  text-transform: uppercase;
+}
+
+.sx-head h2 {
+  margin: 12px 0 12px;
+}
+
+.sx-head p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--sx-body);
+}
+
+/* ---------- 3. Technical Foundation Checklist ---------- */
+.sx-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 46px;
+}
+
+.sx-tech-item {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 12px;
+  padding: 16px 2px 17px;
+  border-top: 1px solid var(--sx-line);
+  transition: border-color .2s;
+}
+
+.sx-tech-item:hover {
+  border-top-color: #7fbdf6;
+}
+
+.sx-tech-item > span {
+  font: italic 15px/1.5 Georgia, "Songti SC", serif;
+  color: #8fb8e6;
+  padding-top: 2px;
+}
+
+.sx-tech-item h3 {
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--sx-ink);
+}
+
+.sx-tech-item p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #6b819c;
+}
+
+.sx-tech-item em {
+  display: inline-block;
+  margin-top: 7px;
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: .3px;
+  color: var(--sx-blue);
+  background: #eef6ff;
+  border: 1px solid #d6e8fb;
+  border-radius: 20px;
+  padding: 2px 9px;
+}
+
+/* ---------- 4. Dark "How It Helps You" Section ---------- */
+.sx-value {
+  position: relative;
+  margin: 44px auto 10px;
+  padding: 42px 44px 38px;
+  border-radius: 26px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 12%, #1f5f9e 0, transparent 46%),
+    linear-gradient(118deg, #0a2544 0, #113a63 58%, #0a2544 100%);
+  color: #fff;
+}
+
+.sx-value:after {
+  content: '';
+  position: absolute;
+  right: -80px;
+  bottom: -120px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 1px solid #6fb6ff2e;
+  box-shadow: 0 0 0 40px #6fb6ff14, 0 0 0 80px #6fb6ff0a;
+  pointer-events: none;
+}
+
+.sx-value .sx-head {
+  position: relative;
+  z-index: 1;
+  max-width: 660px;
+  margin-bottom: 26px;
+}
+
+.sx-value .sx-kicker {
+  color: #8dc4ff;
+}
+
+.sx-value h2 {
+  color: #fff;
+}
+
+.sx-value h2 em {
+  color: #7ec2ff;
+}
+
+.sx-value .sx-head p {
+  color: #bcd6ef;
+}
+
+.sx-value-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 40px;
+}
+
+.sx-value-item {
+  border-top: 1px solid #ffffff26;
+  padding-top: 16px;
+}
+
+.sx-value-item b {
+  display: block;
+  font: italic 13px/1 Georgia, serif;
+  letter-spacing: 1px;
+  color: #7ec2ff;
+  margin-bottom: 8px;
+}
+
+.sx-value-item h3 {
+  font-size: 19px;
+  line-height: 1.5;
+  margin: 0 0 7px;
+  color: #fff;
+}
+
+.sx-value-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #c3d8ee;
+}
+
+/* ---------- 5. Deliverables Checklist ---------- */
+.sx-deliver {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.sx-dcard {
+  background: linear-gradient(160deg, #fff 20%, #f6fbff);
+  border: 1px solid var(--sx-line);
+  border-radius: 18px;
+  padding: 22px 22px 20px;
+  box-shadow: 0 10px 26px #1e6fc00a;
+}
+
+.sx-dcard > span {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #8fb0d3;
+}
+
+.sx-dcard h3 {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 8px 0 6px;
+  color: var(--sx-ink);
+}
+
+.sx-dcard > p {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #7388a3;
+}
+
+.sx-dcard ul {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0 0;
+  border-top: 1px dashed #d9e9fa;
+}
+
+.sx-dcard li {
+  position: relative;
+  padding-left: 19px;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: #46617f;
+  margin-bottom: 6px;
+}
+
+.sx-dcard li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #12a37a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- 6. Comparison Table ---------- */
+.sx-table-wrap {
+  overflow-x: auto;
+  margin-top: 6px;
+  border: 1px solid var(--sx-line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.sx-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.sx-table th,
+.sx-table td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eaf2fb;
+  vertical-align: top;
+  line-height: 1.75;
+}
+
+.sx-table thead th {
+  font-size: 12.5px;
+  letter-spacing: .4px;
+  color: #7c93ae;
+  font-weight: 700;
+  background: #f7fbff;
+  border-bottom: 1px solid #d8e8f9;
+}
+
+.sx-table thead th.is-focus {
+  color: var(--sx-blue);
+  background: #eef6ff;
+}
+
+.sx-table tbody th {
+  font-weight: 700;
+  color: var(--sx-ink);
+  background: #fbfdff;
+  width: 128px;
+  white-space: nowrap;
+}
+
+.sx-table td {
+  color: #5b7ea6;
+}
+
+.sx-table td.is-focus {
+  background: #f8fcff;
+  color: #2d5f92;
+}
+
+.sx-table tbody tr:last-child th,
+.sx-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.sx-table strong {
+  color: var(--sx-blue-deep);
+}
+
+/* ---------- 7. GEO: How AI Understands the Chain ---------- */
+.geo-pipe {
+  margin: 40px auto 6px;
+  padding: 34px 0 30px;
+  border-radius: 24px;
+  background: linear-gradient(170deg, #f2f9ff, #fff 62%);
+  border: 1px solid #e2effc;
+}
+
+.geo-pipe .sx-head {
+  padding: 0 32px;
+}
+
+.geo-pipe ol {
+  list-style: none;
+  margin: 0;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  counter-reset: pipe;
+}
+
+.geo-pipe li {
+  position: relative;
+  padding-top: 16px;
+  border-top: 1px solid #9ecdf4;
+}
+
+.geo-pipe li:before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #2593f5;
+}
+
+.geo-pipe li > span {
+  display: block;
+  font: italic 14px/1 Georgia, serif;
+  color: #8eb9e4;
+  margin-bottom: 7px;
+}
+
+.geo-pipe h3 {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 6px;
+  color: var(--sx-ink);
+}
+
+.geo-pipe p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #6c819c;
+}
+
+.geo-pipe .geo-do {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px dashed #cfe4f9;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: #1f6fc4;
+}
+
+.geo-pipe .geo-do b {
+  color: #8fb0d0;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+/* ---------- 8. Mobile ---------- */
+@media (max-width: 900px) {
+  .sx-tech-grid {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .sx-deliver {
+    grid-template-columns: 1fr;
+  }
+
+  .sx-value {
+    padding: 30px 24px 26px;
+    border-radius: 20px;
+  }
+
+  .sx-value-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .geo-pipe ol {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 20px;
+    gap: 20px 16px;
+  }
+
+  .geo-pipe .sx-head {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .seo-hero {
+    padding-top: 6px;
+  }
+
+  .seo-hero-layout {
+    min-height: 0;
+  }
+
+  .seo-search-art {
+    height: 280px;
+    transform: none;
+  }
+
+  .seo-problems {
+    padding: 16px 0 20px;
+  }
+
+  .seo-services {
+    padding-top: 38px;
+  }
+
+  .seo-editorial {
+    min-height: 0;
+  }
+
+  .seo-illustration {
+    height: 210px;
+  }
+
+  .seo-flow {
+    padding: 34px 0;
+    margin: 26px 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .geo-pipe ol {
+    grid-template-columns: 1fr;
+  }
+
+  .sx-tech-item {
+    padding: 14px 0 15px;
+  }
+}
+
+/* Leave breathing room between the FAQ and the table/cards above. */
+.seo-faq {
+  padding-top: 36px;
+}

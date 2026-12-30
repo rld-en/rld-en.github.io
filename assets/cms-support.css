@@ -1,0 +1,30 @@
+/* Reusable floating support widget; no theme dependency. */
+#floating-support{font:14px/1.7 "Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;color:#153c50}#floating-support *,#floating-support *::before,#floating-support *::after{box-sizing:border-box}#floating-support button,#floating-support input,#floating-support textarea{font:inherit}.support-dialog header button,.support-submit{border:0;color:white}#floating-support a{color:inherit;text-decoration:none}#floating-support img{max-width:100%;height:auto}
+#floating-support[hidden]{display:none}.support-launchers{position:fixed;right:24px;bottom:28px;display:flex;gap:10px;z-index:50}.support-launch{border:1px solid #087f85;border-radius:28px;background:#087f85;color:white;padding:13px 22px;box-shadow:0 8px 26px #153c5026;cursor:pointer}.support-launch.support-ai{background:white;color:#087f85}.support-dialog{position:fixed;inset:0;margin:auto;border:1px solid #d7e5e8;border-radius:18px;padding:0;width:min(490px,calc(100vw - 28px));max-height:calc(100dvh - 32px);color:#153c50;background:white;box-shadow:0 24px 90px #08212f40;overflow:auto}.support-dialog::backdrop{background:#102e4366}.support-dialog header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;background:linear-gradient(110deg,#153c50,#087f85);color:white}.support-dialog h2{margin:0;font-size:21px}.support-dialog header p{font-size:12px;margin:7px 0 0;color:#d9ebed}.support-dialog header button{background:transparent;padding:0;min-width:36px;height:36px;font-size:28px;cursor:pointer}.support-dialog h2 small{font-size:11px;padding:4px 8px;border-radius:15px;background:#ffffff26;font-weight:400}.support-content{padding:24px}.support-content h3{font-size:19px;margin:0 0 12px}.support-dialog label{display:block;font-size:14px;margin:14px 0 7px}.support-dialog em{color:#b53636;font-style:normal}.support-dialog input,.support-dialog textarea{display:block;width:100%;padding:12px;border:1px solid #ccdce1;border-radius:8px;background:#f8fbfc;color:#153c50;margin-top:7px;box-sizing:border-box}.support-dialog :is(input,textarea,button):focus-visible{outline:2px solid #087f85;outline-offset:3px}.support-muted,.support-dialog small{font-size:12px;color:#728b97;line-height:1.7}.support-dialog .support-honeypot{position:absolute;left:-9999px}.support-submit{display:block;width:100%;border-radius:8px;background:#087f85;padding:12px;cursor:pointer}.support-submit:disabled{opacity:.6;cursor:wait}.support-consent{margin:18px 0}.support-captcha{display:flex;gap:12px;align-items:center}.support-captcha input{min-width:0}.support-captcha button{padding:0;background:white;flex-shrink:0}.support-captcha img{display:block}.support-chat[open]{display:flex;flex-direction:column;height:min(690px,calc(100dvh - 32px))}.support-chat header{flex-shrink:0}.support-conversation{flex:1;overflow:auto;background:#f1f7f8;padding:20px;min-height:100px}.support-bubble{padding:13px 16px;border-radius:14px;background:white;margin-bottom:14px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:0 2px 8px #153c5009}.support-bubble.user{background:#d5ece8;margin-left:36px}.support-bubble.assistant{margin-right:18px}.support-prompts{display:flex;flex-wrap:wrap;gap:8px}.support-prompts button{padding:7px 10px;border-radius:16px;border:1px solid #c7dedf;color:#087f85;background:white;font-size:12px;cursor:pointer}#support-chat-form{padding:14px 20px;border-top:1px solid #dfebee}#support-chat-form>a{display:block;text-align:right;font-size:12px;color:#087f85}.support-input-label{font-size:0!important}#support-chat-form small{display:block;margin-top:9px;font-size:10px}#support-chat-form textarea{font-size:14px;resize:none}#support-chat-form [role=status]{font-size:12px;margin:7px 0}.support-dialog [role=status]{overflow-wrap:anywhere}@media(max-width:600px){.support-launchers{right:12px;bottom:16px;gap:8px}.support-launch{padding:10px 15px;font-size:13px}.support-dialog header{padding:16px 18px}.support-content{padding:18px}}
+/* Anchor expanded support panels above their bottom-right launchers. */
+.support-dialog{inset:auto 24px 90px auto;margin:0;width:min(440px,calc(100vw - 48px));max-height:calc(100dvh - 114px)}
+.support-chat[open]{height:min(650px,calc(100dvh - 114px))}
+.support-dialog::backdrop{background:rgba(16,46,67,.12)}
+.support-dialog header{position:sticky;top:0;z-index:1}
+@media(max-width:600px){.support-dialog{inset:auto 12px 76px auto;width:calc(100vw - 24px);max-height:calc(100dvh - 92px)}.support-chat[open]{height:min(600px,calc(100dvh - 92px))}}
+/* Compact message form with an always reachable submit area. */
+.support-message[open]{display:flex;flex-direction:column;overflow:hidden}
+.support-message>header{position:relative;flex:0 0 auto;padding:12px 18px}
+.support-message>header h2{font-size:19px}
+.support-message .support-content{overflow:auto;min-height:0;padding:16px 18px 0;scroll-padding-bottom:90px}
+.support-message .support-content h3{font-size:16px;line-height:1.5;margin:0 0 7px}
+.support-message .support-content>p{margin:6px 0;font-size:13px}
+.support-message label{margin:10px 0 4px;font-size:13px}
+.support-message input,.support-message textarea{padding:9px 10px;margin-top:4px;font-size:13px;line-height:1.5}
+.support-message textarea{height:88px;min-height:68px;resize:vertical;max-height:160px}
+.support-message .support-content small{font-size:11px;line-height:1.5}
+.support-message .support-consent{margin:10px 0;font-size:11px;line-height:1.5}
+.support-message .support-captcha{gap:8px}
+.support-message .support-captcha input{height:40px}
+.support-message .support-captcha img{width:118px;height:40px}
+.support-message-actions{position:sticky;bottom:0;background:white;padding:10px 0 12px;border-top:1px solid #e0ebee;z-index:2}
+.support-message-actions .support-submit{padding:10px;min-height:42px;font-size:14px}
+.support-message-actions [data-message-status]{font-size:12px;line-height:1.5;margin:6px 0 0}
+.support-message-actions [data-message-status]:empty{display:none}
+@media(max-height:650px){.support-message{bottom:16px;max-height:calc(100dvh - 32px)}}
+

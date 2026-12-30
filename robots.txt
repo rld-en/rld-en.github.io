@@ -1,0 +1,134 @@
+User-agent: *
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+
+User-agent: GPTBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: OAI-SearchBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Claude-Web
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: anthropic-ai
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Googlebot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Bingbot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: YouBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Applebot-Extended
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Bytespider
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: meta-externalagent
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: CCBot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Diffbot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: AI2Bot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: cohere-ai
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Timpibot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+User-agent: Applebot
+Disallow: /admin
+Disallow: /install
+Disallow: /api/
+Allow: /
+
+Sitemap: https://en.rld7.com/sitemap.xml
+# llms.txt: https://en.rld7.com/llms.txt
+# llms-full.txt: https://en.rld7.com/llms-full.txt

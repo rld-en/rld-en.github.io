@@ -1,0 +1,148 @@
+/* Header-Specific: Top Info Bar / Brand English Name / Navigation and Dropdown Menus. Must be loaded after rld7-layout.css */
+/* Info Bar + Navigation Sticky as One: Wrap both in the same sticky container so they lock together while scrolling */
+.site-header-shell{position:sticky;top:0;z-index:31}
+html{scroll-padding-top:126px}
+.site-topbar{position:relative;color:#d9e9fb;font-size:12px;background:linear-gradient(100deg,#0c2850 0%,#12457d 58%,#0e63b8 100%)}
+.site-topbar:after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#68baff55,transparent);pointer-events:none}
+.site-topbar-inner{max-width:1220px;width:calc(100% - 64px);margin:0 auto;min-height:36px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.topbar-left{display:flex;align-items:center;gap:12px;min-width:0;white-space:nowrap;overflow:hidden}
+.topbar-left b{font-weight:600;color:#fff;letter-spacing:.3px;flex:none}
+.topbar-left i{width:1px;height:12px;background:#ffffff40;flex:none}
+.topbar-left span{opacity:.78;overflow:hidden;text-overflow:ellipsis}
+.topbar-right{display:flex;align-items:center;gap:18px;flex:none}
+.topbar-phone,.topbar-mail{display:inline-flex;align-items:center;gap:7px;color:#eaf4ff;white-space:nowrap;transition:color .2s}
+.topbar-phone svg,.topbar-mail svg{width:13px;height:13px;flex:none;opacity:.9}
+.topbar-phone span{opacity:.8;font-size:11px}
+.topbar-phone b{font-size:14px;font-weight:800;letter-spacing:.6px;color:#fff}
+.topbar-phone:hover b,.topbar-mail:hover{color:#ffd7a5}
+.topbar-mail{font-size:11px;opacity:.85}
+.topbar-sep{width:1px;height:14px;background:#ffffff38}
+
+.header.header{position:relative;top:auto;z-index:auto;background:#ffffffed;border-bottom:1px solid #dbe9fa;box-shadow:0 6px 24px #1b5fa50d;backdrop-filter:blur(20px)}
+.header .header-row{gap:16px;min-height:78px}
+.header .brand{gap:9px}
+.brand-text{display:flex;flex-direction:column;justify-content:center;gap:5px;line-height:1}
+.brand-text strong{font-size:24px;font-weight:800;letter-spacing:.5px;color:#0d2b53;white-space:nowrap}
+.brand-text small{font-size:9px;font-weight:700;letter-spacing:1.9px;text-transform:uppercase;color:#5c8bbc;white-space:nowrap}
+.header .nav-cta{font-weight:700;letter-spacing:.2px}
+
+/* Main Navigation: Underline Animation for the Active Item and on hover */
+.navigation>.cms-nav>.cms-nav-item>a:after{content:'';position:absolute;bottom:5px;left:50%;transform:translateX(-50%);width:0;height:2px;border-radius:3px;background:linear-gradient(90deg,#3aa8ff,#0b63e5);transition:width .25s}
+.navigation>.cms-nav>.cms-nav-item>a:hover:after,.navigation>.cms-nav>.cms-nav-item>a[aria-current]:after{width:18px}
+
+/* Desktop Dropdown: Card Style + Arrow + Fade-In */
+@media(min-width:801px){
+  .navigation .cms-nav-sub{display:block;position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,8px);min-width:190px;padding:9px;background:#fff;border:1px solid #dbe9fa;border-radius:15px;box-shadow:0 20px 45px #164e8f24;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;z-index:40}
+  .navigation .cms-nav-item:hover>.cms-nav-sub,.navigation .cms-nav-item:focus-within>.cms-nav-sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  .navigation .cms-nav-sub:before{content:'';position:absolute;top:-6px;left:calc(50% - 6px);width:12px;height:12px;background:#fff;border-left:1px solid #dbe9fa;border-top:1px solid #dbe9fa;transform:rotate(45deg)}
+  .navigation .cms-nav-sub:after{content:'';position:absolute;top:-14px;left:0;right:0;height:14px;background:transparent}
+  .navigation .cms-nav-sub .cms-nav-item>a{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:9px;font-size:13px;color:#43618a;white-space:nowrap;transition:background .2s,color .2s}
+  .navigation .cms-nav-sub .cms-nav-item>a:before{content:'';width:5px;height:5px;border-radius:50%;background:#a9cdf1;flex:none;transition:background .2s,transform .2s}
+  .navigation .cms-nav-sub .cms-nav-item>a:after{display:none}
+  .navigation .cms-nav-sub .cms-nav-item>a:hover{background:#eef6ff;color:#0b63e5}
+  .navigation .cms-nav-sub .cms-nav-item>a:hover:before{background:#0b63e5;transform:scale(1.4)}
+  .navigation .cms-nav-sub .cms-nav-item>a[aria-current]{background:#eaf4ff;color:#0b63e5;font-weight:700}
+  /* The Two Rightmost Menus: Right-Align Their Dropdowns to Avoid Overflowing the Right Edge */
+  .navigation>.cms-nav>.cms-nav-item:nth-last-child(-n+2) .cms-nav-sub{left:auto;right:0;transform:translate(0,8px)}
+  .navigation>.cms-nav>.cms-nav-item:nth-last-child(-n+2):hover>.cms-nav-sub,.navigation>.cms-nav>.cms-nav-item:nth-last-child(-n+2):focus-within>.cms-nav-sub{transform:translate(0,0)}
+  .navigation>.cms-nav>.cms-nav-item:nth-last-child(-n+2) .cms-nav-sub:before{left:auto;right:24px}
+}
+
+/* Expand Button Is Mobile-Only (the script injects it into items with submenus) */
+.header .cms-nav-toggle{display:none}
+
+@media(max-width:800px){
+  html{scroll-padding-top:106px}
+  .site-topbar-inner{width:calc(100% - 36px);min-height:32px;gap:10px}
+  .topbar-left span,.topbar-left i,.topbar-mail,.topbar-sep{display:none}
+  .topbar-left b{font-size:11px;overflow:hidden;text-overflow:ellipsis}
+  .topbar-phone b{font-size:13px}
+  .topbar-phone span{display:none}
+  .topbar-right{gap:8px}
+  .header .header-row{min-height:70px}
+  .brand-text strong{font-size:21px}
+  .brand-text small{font-size:8px;letter-spacing:1.3px}
+  .navigation{top:70px}
+  .menu-toggle{display:grid;place-items:center;width:40px;height:36px;padding:0;border-radius:10px;border:1px solid #c9dff8;background:#f2f8ff;color:#0b63e5;font-size:18px}
+  /* Second-Level Menus Collapsed by Default; Tap the Arrow to Expand (see rld7.js); Top-Level Links Still Navigate Directly to Their Category. */
+  .navigation .cms-nav-item>.cms-nav-sub{display:none}
+  .navigation .cms-nav-item.sub-open>.cms-nav-sub{display:block;position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;border-left:1px solid #e0eefc;border-radius:0;min-width:0;margin:2px 0 8px 10px;padding:2px 0 2px 12px;background:transparent}
+  .navigation .cms-nav-sub:before{display:none}
+  .navigation .cms-nav-sub:after{display:none}
+  .navigation>.cms-nav>.cms-nav-item>a{padding:11px 44px 11px 10px;border-radius:9px}
+  .navigation>.cms-nav>.cms-nav-item+.cms-nav-item{border-top:1px solid #eef5fd}
+  .navigation .cms-nav-sub .cms-nav-item>a{padding:8px 38px 8px 10px;font-size:13px;border-radius:8px}
+  .navigation .cms-nav-sub .cms-nav-item>a:after{display:none}
+  .navigation .cms-nav-toggle{position:absolute;right:6px;top:8px;display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid #d9e8f9;border-radius:9px;background:#fff;color:#5b7ea8;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .navigation .cms-nav-toggle svg{width:11px;height:8px;transition:transform .2s}
+  .navigation .cms-nav-toggle[aria-expanded="true"]{background:#eaf4ff;border-color:#b7d8fa;color:#0b63e5}
+  .navigation .cms-nav-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+  .navigation .cms-nav-sub .cms-nav-toggle{right:2px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-color:transparent;background:transparent}
+  .navigation .cms-nav-item{position:relative}
+}
+@media(max-width:420px){
+  .topbar-left{display:none}
+  .site-topbar-inner{justify-content:flex-end}
+  .brand-text small{font-size:7px;letter-spacing:.9px}
+}
+
+/* Top-Level Navigation Increased to 12 Items (added "Export Website"): Tighten Desktop Spacing to Prevent the Consultation Button from Wrapping Inside the 1220px Container. */
+@media(min-width:801px){
+  .header .header-row{gap:12px}
+  .navigation>.cms-nav{gap:17px}
+  .navigation>.cms-nav>.cms-nav-item>a{font-size:13px}
+  .header .nav-cta{padding:11px 16px;font-size:13px}
+}
+@media(min-width:801px) and (max-width:1120px){
+  .navigation>.cms-nav{gap:12px}
+  .navigation>.cms-nav>.cms-nav-item>a{font-size:12.5px}
+  .brand-text small{display:none}
+}
+
+/* ---------- Header Navigation Standardization (2026-12-04) ---------- ⏎ Section pages previously loaded rld7-layout.css again in the main content, after rld7-header.css, ⏎ overriding the compact header rules above and causing "Home navigation to wrap while section pages remained normal". ⏎ The duplicate load has since been removed; here we increase specificity with the .site-header-shell prefix, ⏎ ensuring consistent navigation width on any page and under any stylesheet load order, with top-level text never wrapping. */
+@media(min-width:801px){
+  .site-header-shell .header .header-row{gap:12px}
+  .site-header-shell .navigation{margin-left:auto;min-width:0}
+  .site-header-shell .navigation>.cms-nav{flex-wrap:nowrap;align-items:center;gap:5px}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item{flex:none}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item>a{white-space:nowrap;padding:11px 7px;font-size:13px}
+  .site-header-shell .header .nav-cta{flex:none;padding:11px 15px;font-size:12.5px}
+}
+@media(min-width:801px) and (max-width:1150px){
+  .site-header-shell .header .nav-cta{display:none}
+  .site-header-shell .navigation>.cms-nav{gap:2px}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item>a{padding:10px 5px;font-size:12px}
+  .site-header-shell .brand-text small{display:none}
+}
+/* Narrow Desktop (including browser zoom scaled up to 125%): Switch the header to two rows, with navigation occupying its own full row, ⏎ without compressing or wrapping text, while dropdowns still have room to expand */
+@media(min-width:801px) and (max-width:900px){
+  .site-header-shell .header .header-row{flex-wrap:wrap;min-height:0;padding:9px 0 6px;row-gap:2px}
+  .site-header-shell .header .brand{margin-right:auto}
+  .site-header-shell .header .nav-cta{display:inline-flex;margin-left:auto}
+  .site-header-shell .navigation{order:3;flex:1 0 100%;margin-left:0}
+  .site-header-shell .navigation>.cms-nav{justify-content:space-between;gap:4px}
+}
+
+
+/* ---------- English localization: header layout adaptation (2026-12-30) ---------- */
+/* English navigation labels run roughly twice as wide as the Chinese originals, so the
+   single-row desktop header no longer fits them plus the CTA. Below, the navigation moves
+   onto its own full-width row and is allowed to wrap, keeping every label verbatim. */
+@media (min-width:801px){
+  html{scroll-padding-top:168px}
+  .site-header-shell .header .header-row{flex-wrap:wrap;row-gap:0;padding-top:4px}
+  .site-header-shell .header .brand{padding-top:8px}
+  .site-header-shell .header .nav-cta{order:2;margin-left:auto;margin-top:8px;flex:none}
+  .site-header-shell .navigation{order:3;flex:1 0 100%;margin-left:0;border-top:1px solid #eef5fd}
+  .site-header-shell .navigation>.cms-nav{flex-wrap:wrap;justify-content:flex-start;gap:0 0}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item>a{padding:9px 8px;font-size:12.5px;letter-spacing:-.1px}
+  .site-header-shell .navigation .cms-nav-sub{top:calc(100% + 2px)}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item:nth-child(n+7) .cms-nav-sub{left:auto;right:0;transform:translate(0,8px)}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item:nth-child(n+7):hover>.cms-nav-sub,
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item:nth-child(n+7):focus-within>.cms-nav-sub{transform:translate(0,0)}
+  .site-header-shell .navigation>.cms-nav>.cms-nav-item:nth-child(n+7) .cms-nav-sub:before{left:auto;right:24px}
+  .site-header-shell .navigation .cms-nav-sub .cms-nav-item>a{white-space:nowrap}
+}
+@media (min-width:801px) and (max-width:1150px){
+  .site-header-shell .header .nav-cta{display:inline-flex}
+}

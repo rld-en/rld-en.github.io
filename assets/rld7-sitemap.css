@@ -1,0 +1,27 @@
+/* Sitemap (rld7 Theme): Cards Grouped by Category + Article Index */
+.sm-hero-note{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.sm-hero-note li{font-size:13px;color:#33587f;background:#ffffffc9;border:1px solid #d9eafa;border-radius:999px;padding:6px 14px}
+.sm-hero-note b{color:#1472cf;font-size:15px;margin-right:4px}
+.sm-section{padding-bottom:64px}
+/* Use CSS multi-column layout instead of grid: article counts vary widely across categories, so grid leaves large blank spaces sized to the tallest card. */
+.sm-grid{column-count:3;column-gap:18px}
+.sm-card{break-inside:avoid;margin:0 0 18px;border:1px solid #dceafb;background:linear-gradient(135deg,#fff,#f4f9ff);border-radius:18px;padding:22px 22px 18px;box-shadow:0 8px 22px #2172bc0f,0 2px 4px #2c79c00b}
+.sm-card>h2{margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid #e6f0fb;font-size:18px;line-height:1.4;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sm-card>h2 a{color:#164577;text-decoration:none}
+.sm-card>h2 a:hover{color:#137cff}
+.sm-card>h2 .sm-count{flex:none;font-size:12px;font-weight:600;color:#7d97b8;letter-spacing:.02em}
+.sm-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sm-list>li>a{display:inline-block;font-size:14px;font-weight:600;color:#1c4c7d;text-decoration:none}
+.sm-list>li>a:hover{color:#137cff}
+.sm-posts{list-style:none;margin:8px 0 0;padding:0 0 0 10px;border-left:2px solid #e3effc;display:grid;gap:6px}
+.sm-posts a{display:block;font-size:13px;line-height:1.6;color:#5b7ba3;text-decoration:none}
+.sm-posts a:hover{color:#137cff}
+.sm-single{margin:0;font-size:14px;font-weight:600}
+.sm-single a{color:#1472cf;text-decoration:none}
+.sm-tools{margin-top:20px;border:1px dashed #cfe3f8;background:#f8fbff;border-radius:16px;padding:18px 22px}
+.sm-tools h2{margin:0 0 10px;font-size:15px;color:#164577}
+.sm-tools-links{display:flex;flex-wrap:wrap;gap:8px}
+.sm-tools-links a{font-size:13px;color:#33587f;text-decoration:none;background:#fff;border:1px solid #dfeafb;border-radius:999px;padding:6px 14px}
+.sm-tools-links a:hover{border-color:#a8cdf5;color:#0f62c0}
+@media(max-width:1000px){.sm-grid{column-count:2}}
+@media(max-width:640px){.sm-grid{column-count:1}.sm-card{padding:18px 16px 16px}.sm-card>h2{font-size:16px}.sm-section{padding-bottom:44px}}
