@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RLD 洗车机 | 无接触洗车设备制造与方案</title>
+<meta name="description" content="RLD 洗车机，专注无接触洗车机、龙门往复式洗车机、自助洗车设备的研发、制造与安装调试，提供整站洗车方案。">
+<style>
+  :root{
+    --ink:#0f172a;
+    --muted:#64748b;
+    --line:#e2e8f0;
+    --brand:#0f6fde;
+    --brand-dark:#0b57b0;
+    --bg:#f6f8fb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+  .logo i{display:inline-flex;width:30px;height:30px;border-radius:8px;background:var(--brand);color:#fff;align-items:center;justify-content:center;font-style:normal;font-size:15px}
+  .nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:28px;transition:.2s}
+  .nav a:hover{color:var(--brand)}
+  .hero{background:radial-gradient(1200px 400px at 50% -80px,#e8f1ff 0%,#fff 70%);padding:88px 0 64px;text-align:center}
+  .badge{display:inline-block;font-size:13px;color:var(--brand);background:#e8f1ff;border:1px solid #cfe1fb;padding:5px 12px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:44px;line-height:1.25;letter-spacing:-.5px;font-weight:800}
+  h1 span{color:var(--brand)}
+  .sub{max-width:640px;margin:18px auto 0;color:var(--muted);font-size:17px}
+  .cta{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 28px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+  .btn-main{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,111,222,.25)}
+  .btn-main:hover{background:var(--brand-dark)}
+  .btn-ghost{border:1px solid var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  section{padding:72px 0}
+  .sec-head{text-align:center;margin-bottom:44px}
+  .sec-head h2{font-size:30px;font-weight:800;letter-spacing:-.3px}
+  .sec-head p{color:var(--muted);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;transition:.25s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(15,23,42,.08);border-color:#cfe1fb}
+  .card h3{font-size:19px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15px}
+  .num{width:36px;height:36px;border-radius:10px;background:#e8f1ff;color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:16px}
+  .soft{background:var(--bg)}
+  .feat{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .feat-item{display:flex;gap:14px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:12px}
+  .feat-item b{display:block;margin-bottom:4px}
+  .feat-item p{color:var(--muted);font-size:14.5px}
+  .contact{background:var(--ink);color:#fff;border-radius:18px;padding:48px;text-align:center}
+  .contact h2{font-size:28px;margin-bottom:12px}
+  .contact p{color:#94a3b8;margin-bottom:26px}
+  .contact .btn-main{box-shadow:none}
+  .info{display:flex;gap:36px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-size:14.5px;color:#cbd5e1}
+  footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:13.5px}
+  @media (max-width:860px){
+    .grid,.feat{grid-template-columns:1fr}
+    h1{font-size:32px}
+    .nav a{display:none}
+    .hero{padding:64px 0 48px}
+    section{padding:52px 0}
+    .contact{padding:34px 22px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><i>R</i>RLD 洗车机</div>
+    <nav>
+      <a href="#products">产品</a>
+      <a href="#why">优势</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<div class="hero">
+  <div class="wrap">
+    <div class="badge">洗车机 · 研发 / 制造 / 安装</div>
+    <h1>无接触洗车机<br><span>整站方案，一站交付</span></h1>
+    <p class="sub">面向加油站、汽车美容店、4S 店与自助洗车场景，提供设备选型、场地设计、安装调试与售后维护。</p>
+    <div class="cta">
+      <a class="btn btn-main" href="#contact">获取方案与报价</a>
+      <a class="btn btn-ghost" href="#products">查看产品</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 产品 ===== -->
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>主营产品</h2>
+      <p>按场地面积、日均车流量与预算匹配机型</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>无接触洗车机</h3>
+        <p>360° 高压水刀清洗，免接触车身，适合高车流站点；可配风干系统与废水回收。</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>龙门往复式洗车机</h3>
+        <p>刷洗 + 水洗组合，清洗效率稳定，适合汽车美容店与 4S 店日常作业。</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>自助 / 共享洗车设备</h3>
+        <p>扫码支付、按时计费，占地小、投放灵活，适合社区、停车场与加油站配套。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 优势 ===== -->
+<section id="why" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>为什么选择我们</h2>
+      <p>从选型到验收，全流程有专人跟进</p>
+    </div>
+    <div class="feat">
+      <div class="feat-item"><div><b>按场地出方案</b><p>先看现场尺寸、水电条件与车流，再定机型，不做硬推。</p></div></div>
+      <div class="feat-item"><div><b>安装调试到位</b><p>设备到场后负责安装、水路电路对接与试运行验收。</p></div></div>
+      <div class="feat-item"><div><b>配件供应稳定</b><p>常用易损件常备库存，减少停机等待时间。</p></div></div>
+      <div class="feat-item"><div><b>售后响应及时</b><p>远程指导 + 上门维保，运营期问题有人对接。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>聊聊你的场地</h2>
+      <p>把场地照片和尺寸发过来，我们给一版配置建议</p>
+      <a class="btn btn-main" href="tel:000-0000-0000">电话咨询</a>
+      <div class="info">
+        <span>电话：000-0000-0000（待替换）</span>
+        <span>微信：待替换</span>
+        <span>地址：待替换</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 RLD 洗车机 · 本站内容待完善</div>
+</footer>
+
+</body>
+</html>
